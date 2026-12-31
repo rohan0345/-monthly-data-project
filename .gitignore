@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Client raw data - never upload
+raw/
+
+# Jupyter
+.ipynb_checkpoints/
